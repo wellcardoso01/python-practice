@@ -26,3 +26,4 @@ print(f"este e o valor do pi {3.14}")
 valor = 29.99
 altura = 1.75
 pi = 3.14259
+...
