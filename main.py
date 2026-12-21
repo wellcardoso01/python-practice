@@ -27,3 +27,16 @@ valor = 29.99
 altura = 1.75
 pi = 3.14259
 ...
+
+Idade = int(input("sua idade: "))
+if Idade>=18:
+  print("você é maior de idade!")
+else:
+  print("você é menor de idade.")
+...
+
+numero = int(input("digite um numero: "))
+if numero %2 == 0:
+   print("o número e par!")
+else: 
+   print("o número é impar!")
